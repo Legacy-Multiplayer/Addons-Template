@@ -115,7 +115,7 @@ Release packages include generated `.d.lua` signatures for autocomplete and argu
 Definitions are editor-only; do not execute them as server scripts.
 
 ```text
-lmp install Legacy-Multiplayer/Addons-Template:<version>
+lmp install Legacy-Multiplayer/Addons-Template:v1.0.1
 ```
 
 LMP installs the native addon in `addons/` and its signatures in `.lmp/definitions/`.
