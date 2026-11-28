@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "repository": "Legacy-Multiplayer/Addons-Template",
+  "name": "ExampleAddon",
+  "dependencies": {}
+}
